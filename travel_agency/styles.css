@@ -1,0 +1,62 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: #1d2935;
+}
+
+.navbar {
+  background: rgba(9, 38, 53, .92);
+  backdrop-filter: blur(8px);
+}
+
+.travel-hero {
+  min-height: 100vh;
+  padding-top: 76px;
+  background:
+    linear-gradient(rgba(4, 30, 46, .55), rgba(4, 30, 46, .55)),
+    url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1800&q=85")
+    center/cover no-repeat;
+}
+
+.travel-hero .lead {
+  max-width: 760px;
+}
+
+section {
+  scroll-margin-top: 70px;
+}
+
+.destination-card {
+  overflow: hidden;
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.destination-card:hover {
+  transform: translateY(-6px);
+}
+
+.destination-card img {
+  height: 240px;
+  object-fit: cover;
+}
+
+.footer {
+  background: #092635;
+}
+
+.footer a {
+  font-size: 1.15rem;
+}
+
+@media (max-width: 767.98px) {
+  .travel-hero {
+    min-height: 90vh;
+  }
+
+  .travel-hero h1 {
+    font-size: 2.7rem;
+  }
+}
